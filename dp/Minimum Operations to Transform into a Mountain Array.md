@@ -1,5 +1,7 @@
 # Minimum Operations to Transform into a Mountain Array (DP with running minimum)
 
+**Revised:** 20-12-2026
+
 **Source:** LeetCode Bi-weekly Contest 196 (problem number and link not confirmed). Contest-hard medium. Not a priority for interviews, so treat it as a "revisit if time" item.
 
 **Problem:** Given `nums` (length n), one operation changes any element by +1 or -1, and all elements must stay at least 1. A mountain array has a peak index `p` with `0 < p < n-1`, strictly increasing up to `p` and strictly decreasing after it. Return the minimum operations to make `nums` a mountain, or `-1` if impossible (only when n < 3).
