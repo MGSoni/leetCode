@@ -2,6 +2,8 @@
 
 **Pattern:** Graph Traversal — DFS Cycle Detection (Directed Graph)
 
+**Revised**: 22:12:2026
+
 ## Problem
 Given `numCourses` and prerequisite pairs `[a, b]` (course `a` requires course
 `b` first), determine if it's possible to finish all courses — i.e., does the
