@@ -2,6 +2,8 @@
 Revised: 1-11-2026
 **Pattern:** Graph Traversal — DFS (Recursive)
 
+Revised: 22-12-2026 with bfs (queue)
+
 ## Problem
 Given a grid of `1` (land) and `0` (water), 4-directionally connected, return
 the area (cell count) of the **largest** connected island. Return `0` if there
