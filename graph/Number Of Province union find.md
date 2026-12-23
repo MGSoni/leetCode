@@ -1,5 +1,7 @@
 # Number of Provinces (Union-Find)
 
+**Revised**: 23-12-2026 (Still lack clarity on finder function)
+
 **Problem:** LeetCode 547. Given an n x n matrix `isConnected` where `isConnected[i][j] == 1` means city i and city j are directly connected, return the number of provinces (groups of cities connected directly or indirectly).
 
 **Link:** https://leetcode.com/problems/number-of-provinces/
