@@ -3,6 +3,7 @@
 **Pattern:** Graph Traversal — DFS Topological Sort
 
 **Revised**: 22-12-2026 DFS( modified Course Shedule to return list)
+Resolved using kahns as well
 
 ## Problem
 Given `numCourses` and prerequisite pairs `[a, b]` (course `a` requires course
