@@ -1,8 +1,12 @@
-# Redundant Connection (Union-Find)
+# Redundant Connection (Union-Find
+
+**Revised**: 23-12-2026 (Still lack clarity on finder function)
 
 **Problem:** LeetCode 684. A graph started as a tree with n nodes (labeled 1 to n), then one extra edge was added. Given `edges` (n edges), return the edge that can be removed so the graph is a tree again. If several answers exist, return the one that appears last in the input.
 
 **Link:** https://leetcode.com/problems/redundant-connection/
+
+
 
 **Pattern:** Union-Find, cycle detection. Process edges in order; the edge whose two ends already share a leader closes the cycle.
 
