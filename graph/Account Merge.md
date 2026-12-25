@@ -1,5 +1,8 @@
 # Accounts Merge (Union-Find)
 
+**Revised**: 24-12-2026
+
+
 **Problem:** LeetCode 721. Given a list of accounts, each `[name, email1, email2, ...]`, merge accounts that share at least one email. Return merged accounts as `[name, sorted unique emails...]`, in any order. Two accounts can have the same name and still be different people.
 
 **Link:** https://leetcode.com/problems/accounts-merge/
