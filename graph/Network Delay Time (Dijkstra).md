@@ -1,5 +1,7 @@
 # Network Delay Time (Dijkstra)
 
+**Revised**: 25-12-2026
+
 **Problem:** LeetCode 743. Given directed weighted edges `times[i] = [from, to, time]`, a number of cities `n` (labelled 1 to n) and a start city `k`, a signal starts at `k` and spreads along the roads. Return the time until every city has received it, or `-1` if some city can never be reached.
 
 **Link:** https://leetcode.com/problems/network-delay-time/
