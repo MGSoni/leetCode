@@ -1,5 +1,6 @@
 # Merge k Sorted Lists
 
+**Revised**: 26-12-2026
 **Pattern:** K-way merge with a min-heap of list heads (linked-list version of [[kth-smallest-sorted-matrix-heap]])
 
 ## Problem
