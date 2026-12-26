@@ -1,5 +1,7 @@
 # Kth Largest Element in an Array
 
+**Revised**: 26-12-2026
+
 **Pattern:** Heap, top-K (min-heap of size k)
 
 ## Problem
