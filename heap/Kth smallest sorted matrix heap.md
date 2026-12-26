@@ -1,5 +1,7 @@
 # Kth Smallest Element in a Sorted Matrix
 
+**Revised** : 26-12-2026
+
 **Pattern:** K-way merge with a min-heap (each row is a sorted list)
 
 ## Problem
