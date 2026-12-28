@@ -1,5 +1,7 @@
 # Koko Eating Bananas
 
+**Revised**: 28-12-2026
+
 **Pattern:** Binary search on the answer (the answer is a value, and a check function says whether it works)
 
 ## Problem
