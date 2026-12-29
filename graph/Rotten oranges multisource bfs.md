@@ -1,5 +1,5 @@
 # Rotten Oranges
-Revised: 29-10-2026
+Revised: 29-12-2026
 
 **Pattern:** Graph Traversal — Multi-Source BFS with Level/Batch Tracking
 
