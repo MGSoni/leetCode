@@ -2,7 +2,11 @@
 
 **Pattern:** Prefix Sum + HashMap (first-occurrence index)
 
-Revised: 28-10-2026
+**Revised:** 28-10-2026
+
+**Revised:** 30-12-2026
+
+
 
 ## Problem
 Given a binary array `nums` (only `0`s and `1`s), return the maximum length of a
