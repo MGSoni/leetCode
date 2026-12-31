@@ -2,6 +2,8 @@
 
 **Pattern:** Graph Traversal — BFS on a Grid
 
+**Revised:** 31-12-2026 renamed to dfs instead of bfs
+
 ## Problem
 Given an `m x n` 2D grid of `'1'` (land) and `'0'` (water), count the number of
 islands. An island is formed by land cells connected **horizontally or
