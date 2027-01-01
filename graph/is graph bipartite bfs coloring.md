@@ -1,6 +1,7 @@
 # Is Graph Bipartite? (2-Coloring)
 
 **Pattern:** Graph Traversal — BFS + 2-Coloring, Disconnected Components
+**Revised** 01-01-2027 ( was not able to remember color logic)
 
 ## Problem
 Given an undirected graph, determine if its nodes can be split into two groups
