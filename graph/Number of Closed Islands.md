@@ -2,6 +2,8 @@
 
 **Pattern:** Graph Traversal — DFS, Two-Pass Technique
 
+**Revised** 1-1-27 using bfs
+
 ## Problem
 Grid where `0` = land, `1` = water (note: flipped convention from typical
 island problems). An island is a connected group of `0`s. A **closed** island
